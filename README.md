@@ -1,5 +1,7 @@
 # tool-call-log
 
+[![CI](https://github.com/MukundaKatta/tool-call-log/actions/workflows/ci.yml/badge.svg)](https://github.com/MukundaKatta/tool-call-log/actions/workflows/ci.yml)
+
 Log every LLM tool call and result to JSONL for audit, debug, and replay.
 
 Zero dependencies. Python 3.10+. MIT.
@@ -99,6 +101,18 @@ class ToolCallRecord:
 ### `load_tool_log(path) -> list[ToolCallRecord]`
 
 Load records without creating a logger.
+
+## Development
+
+The test suite uses only the Python standard library (`unittest`), so no
+extra packages are required:
+
+```bash
+python3 -m unittest discover -s tests
+```
+
+CI runs these tests on Python 3.10–3.13 (see
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml)).
 
 ## License
 
