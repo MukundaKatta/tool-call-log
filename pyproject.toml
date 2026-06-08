@@ -18,7 +18,14 @@ classifiers = [
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
 ]
+
+[project.urls]
+Homepage = "https://github.com/MukundaKatta/tool-call-log"
+Repository = "https://github.com/MukundaKatta/tool-call-log"
+Issues = "https://github.com/MukundaKatta/tool-call-log/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
